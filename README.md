@@ -8,13 +8,13 @@ Portfolio and CV: [efraprojects.com](https://efraprojects.com)
 
 ## About this GitHub
 
-Most of my 17 years of work lives in private repositories owned by the companies and clients I built it for, so it cannot be shown here. This account holds my own projects. Owlid is developed in the open, with its full history. The others are curated public snapshots: each one is developed privately and released with credentials, account identifiers and private data removed, which is why those repositories start with a single commit. Live demos and walkthroughs are linked below and on [efraprojects.com](https://efraprojects.com).
+Most of my 17 years of work lives in private repositories owned by the companies and clients I built it for, so it cannot be shown here. This account holds my own projects. Owlid's repository keeps its full development history; the others are curated public snapshots: each one is developed privately and released with credentials, account identifiers and private data removed, which is why those repositories start with a single commit. Live demos and walkthroughs are linked below and on [efraprojects.com](https://efraprojects.com).
 
 ## Featured systems
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [Owlid](https://github.com/EfraHdz-git/owlid) | Open-source supervision for AI coding agents (formerly Orchid): hooks in Claude Code, Codex, Cursor and Antigravity; deterministic rules, a lead agent with bounded authority, and passkey-verified approvals from WhatsApp, Claude or ChatGPT. [Demo](https://owlid.codetrend.com/landing/) · [Architecture](https://owlid.codetrend.com/architecture/) | Go, SQLite, WebAuthn, Claude on Bedrock, MCP, React |
+| [Owlid](https://github.com/EfraHdz-git/owlid) | Supervision for AI coding agents (formerly Orchid): hooks in Claude Code, Codex, Cursor and Antigravity; deterministic rules, a lead agent with bounded authority, and passkey-verified approvals from WhatsApp, Claude or ChatGPT. [Demo](https://owlid.codetrend.com/landing/) · [Architecture](https://owlid.codetrend.com/architecture/) | Go, SQLite, WebAuthn, Claude on Bedrock, MCP, React |
 | [Sponsr](https://github.com/EfraHdz-git/Sponsr) | Evidence-grounded job matching: register-verified employers, fact-checked tailored CVs, a remote MCP server (OAuth 2.1) for Claude and ChatGPT, prompt caching | Python, FastAPI, Claude on Bedrock, React |
 | [ForgeAI](https://github.com/EfraHdz-git/ForgeAI) | Multi-agent product discovery: market signals, skeptical evaluation, competitor research and a build-validated prototype behind a human gate | C# / .NET 9, Claude on Bedrock, Claude Code, React |
 | [TradeLab](https://github.com/EfraHdz-git/TradeLab) | Autonomous multi-instrument trading: 11 per-instrument XGBoost event classifiers, a Claude Agent SDK analyst with MCP tools, risk limits in a separate service | C# / .NET, Python, XGBoost, React |
