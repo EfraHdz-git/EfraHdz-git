@@ -42,6 +42,6 @@ Go, Python and FastAPI, C# / .NET, TypeScript and React, Swift, SQL Server. OAut
 
 ## Contact
 
-Open to conversations about senior applied AI, solutions architecture and AI platform roles. The quickest way to reach me is email.
+Open to Principal and senior roles in Applied AI, Forward Deployed Engineering, Solutions Architecture and AI platforms. The quickest way to reach me is by email.
 
 [efraprojects.com](https://efraprojects.com) · [LinkedIn](https://www.linkedin.com/in/efraim-hernandez-a842431b0/) · jobs.efrahdz@gmail.com
