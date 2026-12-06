@@ -2,7 +2,7 @@
 
 **Principal Software Architect, Applied AI.** 17+ years in enterprise software, from hands-on development and SAP integration to staff-level engineering and global platform architecture.
 
-I work with executives to define the problem, architect the solution with engineering teams, and personally build the critical parts: agent systems on Claude and Amazon Bedrock, MCP servers secured with OAuth, and LLM pipelines that are evaluated and grounded in evidence. Today I lead the architecture and on-site rollout of a global R&D platform across three continents, and I run Codetrend, a multi-tenant SaaS company live in Mexico.
+I work with executives to define the problem, architect the solution with engineering teams, and personally build the critical parts: agent systems on Claude and Amazon Bedrock, MCP servers secured with OAuth, and LLM pipelines that are evaluated and grounded in evidence. Today I lead the architecture and on-site rollout of a global R&D platform across three continents, and as co-founder of Codetrend I lead the technical vision, architecture and engineering of AI-native products and multi-tenant commercial platforms.
 
 Portfolio and CV: [efraprojects.com](https://efraprojects.com)
 
@@ -14,8 +14,8 @@ Most of my 17 years of work lives in private repositories owned by the companies
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [Owlid](https://github.com/EfraHdz-git/owlid) | Supervision for AI coding agents (formerly Orchid): hooks in Claude Code, Codex, Cursor and Antigravity; deterministic rules, a lead agent with bounded authority, and passkey-verified approvals from WhatsApp, Claude or ChatGPT. [Demo](https://owlid.codetrend.com/landing/) · [Architecture](https://owlid.codetrend.com/architecture/) | Go, SQLite, WebAuthn, Claude on Bedrock, MCP, React |
-| [Sponsr](https://github.com/EfraHdz-git/Sponsr) | Evidence-grounded job matching: register-verified employers, fact-checked tailored CVs, a remote MCP server (OAuth 2.1) for Claude and ChatGPT, prompt caching | Python, FastAPI, Claude on Bedrock, React |
+| [Owlid](https://github.com/EfraHdz-git/owlid) | Governance and security platform for autonomous coding agents (Claude Code, Codex, Cursor and Antigravity): distributed policy enforcement, bounded AI supervision, passkey-verified approvals, cryptographic audit trails and secure MCP infrastructure, with automated CI/CD, release pipelines and adversarial testing. [Demo](https://owlid.codetrend.com/landing/) · [Architecture](https://owlid.codetrend.com/architecture/) | Go, SQLite, WebAuthn, Claude on Bedrock, MCP, React |
+| [Sponsr](https://github.com/EfraHdz-git/Sponsr) | AI-powered job matching with evidence-grounded CV generation and MCP integration (OAuth 2.1) with Claude and ChatGPT; two Claude models benchmarked on 278 evaluation cases, later CV costs cut by about 33% with prompt caching | Python, FastAPI, Claude on Bedrock, React |
 | [ForgeAI](https://github.com/EfraHdz-git/ForgeAI) | Multi-agent product discovery: market signals, skeptical evaluation, competitor research and a build-validated prototype behind a human gate | C# / .NET 9, Claude on Bedrock, Claude Code, React |
 | [TradeLab](https://github.com/EfraHdz-git/TradeLab) | Autonomous multi-instrument trading: 11 per-instrument XGBoost event classifiers, a Claude Agent SDK analyst with MCP tools, risk limits in a separate service | C# / .NET, Python, XGBoost, React |
 
@@ -38,7 +38,7 @@ Smaller prototypes, each with a live demo:
 
 ## Tools I use most
 
-C# / .NET, TypeScript and React, SQL Server, Python and FastAPI, Swift. Claude, Claude Agent SDK, Claude Code and MCP on Amazon Bedrock. AWS and Azure. SAP and ERP integration, Stripe Connect, Mercado Pago, Mercado Libre and CFDI 4.0 e-invoicing. ESP32 and Raspberry Pi for IoT and edge.
+Go, Python and FastAPI, C# / .NET, TypeScript and React, Swift, SQL Server. OAuth 2.1, distributed systems and CI/CD. Claude, Claude Agent SDK, Claude Code and MCP on Amazon Bedrock. AWS and Azure. SAP and ERP integration, Stripe Connect, Mercado Pago, Mercado Libre and CFDI 4.0 e-invoicing. ESP32 and Raspberry Pi for IoT and edge.
 
 ## Contact
 
