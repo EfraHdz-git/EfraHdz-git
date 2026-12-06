@@ -2,7 +2,7 @@
 
 **Principal Software Architect, Applied AI.** 17+ years in enterprise software, from hands-on development and SAP integration to staff-level engineering and global platform architecture.
 
-I work with executives to define the problem, architect the solution with engineering teams, and personally build the critical parts: agent systems on Claude and Amazon Bedrock, MCP servers secured with OAuth, and LLM pipelines that are evaluated and grounded in evidence. Today I lead the architecture and on-site rollout of a global R&D platform across three continents, and as co-founder of Codetrend I lead the technical vision, architecture and engineering of AI-native products and multi-tenant commercial platforms.
+I work with executives to define the problem, architect the solution with engineering teams, and personally build the critical parts: agent systems on Claude and Amazon Bedrock, MCP servers secured with OAuth, and LLM pipelines that are evaluated and grounded in evidence. Today I lead enterprise architecture, applied AI and engineering delivery for a global R&D platform used across seven countries, and as co-founder of Codetrend I lead the technical vision, architecture and engineering of AI-native products and multi-tenant commercial platforms.
 
 Portfolio and CV: [efraprojects.com](https://efraprojects.com)
 
